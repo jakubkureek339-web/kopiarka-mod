@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "kopiarka",
+  "version": "1.0.0",
+  "name": "Kopiarka",
+  "description": "Shulker + lejek + skrzynia + dzwignia = kopiowanie itemow",
+  "environment": "*",
+  "mixins": ["kopiarka.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "java": ">=21" }
+}
